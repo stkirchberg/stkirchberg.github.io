@@ -71,7 +71,7 @@ const translations = {
         skill_env_desc: "Linux-Expertise, automatisierte Deployments und System-Hardening.",
 
         proj_vincere_desc: "Dezentrale, null-governance Kommunikationsplattform im Tor-Netzwerk.<br>Mit eigener Schicht kryptographischer Primitives, Multi-Hop-Onion-Routing-Integration und strikt regeloser Protokollarchitektur für absolute Datensouveränität.",
-        proj_games_desc: "Telegram-Mini-App.<br>Minimalistisch, schnell, kein unnötiger Ballast.",
+        proj_fivewins_desc: "Ein Strategiespiel innerhalb von Telegram, das auf dem chinesischen Spiel Gomoku basiert. Das Ziel von „Five Wins“ ist es, fünf Steine ​​in einer Reihe auf einem unendlich großen Spielfeld zu platzieren.<br>Es handelt sich um ein Multiplayer-Spiel, bei dem man gegen zufällige Gegner, Freunde oder den Computer antreten kann.<br>Das Spiel bietet eine Integration der Telegram Wallet sowie die Möglichkeit, „Telegram Stars“ zu nutzen, um in der Rangliste der aktivsten Spieler aufzusteigen.",
         proj_grit_desc: "Performance-optimierte Seite für eine Naturheilpraxis.<br>Sauberes UI und schnelle Assets.",
         proj_knot_desc: "Networking-Tool mit Telegram als Transport-Layer.<br>Token-Auth und SQLite-Backend.",
 
@@ -109,7 +109,7 @@ const translations = {
         
 
         proj_vincere_desc: "A decentralized, zero-governance communication platform operating within the Tor network.<br>Featuring a proprietary cryptographic primitives layer, multi-hop onion routing integration, and a strictly rule-less protocol architecture for absolute data sovereignty.",
-        proj_games_desc: "A bespoke website for Telegram mini-games.<br>Focus on minimalist aesthetics and optimized performance.",
+        proj_fivewins_des: "A strategy game within Telegram, based on the Chinese game Gomoku. The objective of Five Wins is to place five stones in a row on an infinite game board.<br>It is a multiplayer game, allowing you to play against random opponents, friends, or the computer.<br>The game features integration with the Telegram Wallet, as well as the use of Telegram Stars to climb the leaderboard of top contributors.",
         proj_grit_desc: "A high-performance website designed for a naturopathic practice.<br>Focus on responsive UI and seamless user experience.",
         proj_knot_desc: "A private networking tool leveraging Telegram as a transport layer.<br>Features token-based authentication and SQLite storage.",
         
