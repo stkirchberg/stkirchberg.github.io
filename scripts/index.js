@@ -16,7 +16,7 @@ links.forEach(link => {
 
 window.addEventListener('scroll', () => {
     let current = "about";
-    
+
     sections.forEach(section => {
         const sectionTop = section.offsetTop;
         if (pageYOffset >= sectionTop - 100) {
@@ -33,7 +33,6 @@ window.addEventListener('scroll', () => {
     });
 });
 
-
 document.querySelector('.whatsapp-link').addEventListener('click', (e) => {
     e.preventDefault();
 });
@@ -42,8 +41,6 @@ window.addEventListener('mousemove', (e) => {
     document.documentElement.style.setProperty('--mouse-x', `${e.clientX}px`);
     document.documentElement.style.setProperty('--mouse-y', `${e.clientY}px`);
 });
-
-
 
 
 const translations = {
@@ -71,7 +68,7 @@ const translations = {
         skill_env_desc: "Linux-Expertise, automatisierte Deployments und System-Hardening.",
 
         proj_vincere_desc: "Dezentrale, null-governance Kommunikationsplattform im Tor-Netzwerk.<br>Mit eigener Schicht kryptographischer Primitives, Multi-Hop-Onion-Routing-Integration und strikt regeloser Protokollarchitektur für absolute Datensouveränität.",
-        proj_fivewins_desc: "Ein Strategiespiel innerhalb von Telegram, das auf dem chinesischen Spiel Gomoku basiert. Das Ziel von „Five Wins“ ist es, fünf Steine ​​in einer Reihe auf einem unendlich großen Spielfeld zu platzieren.<br>Es handelt sich um ein Multiplayer-Spiel, bei dem man gegen zufällige Gegner, Freunde oder den Computer antreten kann.<br>Das Spiel bietet eine Integration der Telegram Wallet sowie die Möglichkeit, „Telegram Stars“ zu nutzen, um in der Rangliste der aktivsten Spieler aufzusteigen.",
+        proj_fivewins_desc: "Ein Strategiespiel auf Telegram, das auf dem chinesischen Spiel Gomoku basiert. Ziel von „Five Wins“ ist es, auf einem unbegrenzten Spielfeld fünf Steine in eine Reihe zu setzen.<br>Man kann gegen zufällige Gegner, Freunde oder den Computer antreten.<br>Das Spiel ist mit der Telegram Wallet verknüpft. Mit Telegram Stars kann man außerdem in der Rangliste der aktivsten Unterstützer aufsteigen.",
         proj_grit_desc: "Performance-optimierte Seite für eine Naturheilpraxis.<br>Sauberes UI und schnelle Assets.",
         proj_knot_desc: "Networking-Tool mit Telegram als Transport-Layer.<br>Token-Auth und SQLite-Backend.",
 
@@ -82,7 +79,6 @@ const translations = {
         contact_status: "# Status: Bereit für neue Projekte und Kollabos.",
         contact_echo: "echo \"Schreiben Sie mir!\""
     },
-
 
     en: {
         nav_about: "About",
@@ -106,13 +102,12 @@ const translations = {
         skill_soft_desc: "Learning low-level programming, object-oriented software design, and version control.",
         skill_env_title: "Environment",
         skill_env_desc: "Expertise in Linux distributions, including custom deployments and system hardening.",
-        
 
         proj_vincere_desc: "A decentralized, zero-governance communication platform operating within the Tor network.<br>Featuring a proprietary cryptographic primitives layer, multi-hop onion routing integration, and a strictly rule-less protocol architecture for absolute data sovereignty.",
-        proj_fivewins_des: "A strategy game within Telegram, based on the Chinese game Gomoku. The objective of Five Wins is to place five stones in a row on an infinite game board.<br>It is a multiplayer game, allowing you to play against random opponents, friends, or the computer.<br>The game features integration with the Telegram Wallet, as well as the use of Telegram Stars to climb the leaderboard of top contributors.",
+        proj_fivewins_desc: "A strategy game on Telegram based on the Chinese game Gomoku. The goal of Five Wins is to place five stones in a row on an unlimited board.<br>You can play against random opponents, friends, or the computer.<br>The game integrates with the Telegram Wallet. You can also use Telegram Stars to climb the leaderboard of top contributors.",
         proj_grit_desc: "A high-performance website designed for a naturopathic practice.<br>Focus on responsive UI and seamless user experience.",
         proj_knot_desc: "A private networking tool leveraging Telegram as a transport layer.<br>Features token-based authentication and SQLite storage.",
-        
+
         contact_welcome: "Welcome to the interactive contact module. Establishing secure connection...",
         contact_last: "Last login:",
         contact_social_title: "[ Social & Instant Messaging ]",
@@ -131,9 +126,10 @@ function updateLanguage(lang) {
             el.innerHTML = translations[lang][key];
         }
     });
+
     document.documentElement.lang = lang;
     localStorage.setItem('preferred-lang', lang);
-    
+
     const initialActive = document.querySelector('.nav-link.active');
     setTimeout(() => moveIndicator(initialActive, activeInd), 50);
 }
@@ -142,7 +138,6 @@ langToggle.addEventListener('change', () => {
     const newLang = langToggle.checked ? 'de' : 'en';
     updateLanguage(newLang);
 });
-
 
 window.addEventListener('load', () => {
     const savedLang = localStorage.getItem('preferred-lang') || 'en';
